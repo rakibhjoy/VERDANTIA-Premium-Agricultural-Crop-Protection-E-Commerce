@@ -2,6 +2,9 @@
 
 An editorial, luxury agricultural technology e-commerce platform built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion** — tailored for **Pesticides, Agrochemicals, Fertilizers, Hybrid Seeds, and Precision Agricultural Equipment** across Bangladesh.
 
+### 🌐 Live Website
+**[Visit VERDANTIA Live →](https://rakibhjoy.github.io/VERDANTIA-Premium-Agricultural-Crop-Protection-E-Commerce/)**
+
 ---
 
 ## ✨ Key Features
