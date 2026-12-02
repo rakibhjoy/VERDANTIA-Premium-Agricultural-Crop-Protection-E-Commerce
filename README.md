@@ -56,7 +56,7 @@ Create a new public repository on GitHub (for example, `verdantia-agro`).
 
 ### 2. Connect Remote & Push `main`
 ```bash
-git remote add origin https://github.com/rakibhjoy/verdantia-agro.git
+git remote add origin https://github.com/rakibhjoy/VERDANTIA-Premium-Agricultural-Crop-Protection-E-Commerce.git
 git push -u origin main
 ```
 
@@ -64,7 +64,7 @@ git push -u origin main
 1. Open your repository on GitHub → **Settings** → **Pages**.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
 3. The **Deploy VERDANTIA to GitHub Pages** workflow will automatically build and publish your site to:
-   `https://rakibhjoy.github.io/verdantia-agro/`
+   `https://rakibhjoy.github.io/VERDANTIA-Premium-Agricultural-Crop-Protection-E-Commerce/`
 
 ---
 
